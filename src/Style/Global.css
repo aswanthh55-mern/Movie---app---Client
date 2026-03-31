@@ -1,0 +1,727 @@
+@import url(Variable.css);
+
+
+/* -------------- Login --------------- */
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    font-family: sans-serif;
+}
+
+
+
+.login {
+    height: 100vh;
+    width: 100%;
+    background-color: var(--primary-color);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.login-a img {
+    width: 100%;
+    height: 100vh;
+    border-top-right-radius: 80px;
+    border-bottom-right-radius: 80px;
+    box-shadow: 5px 5px 8px black;
+}
+
+.login-b {
+    width: 35%;
+    height: 50vh;
+    background-color: var(--secondary-color);
+    box-shadow: 0 0 8px 3px black;
+    border-radius: 30px;
+    margin-left: 120px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.login-b input,
+.register-b input {
+    width: 90%;
+    height: 40px;
+    font-size: medium;
+    margin-top: 30px;
+    border: 0;
+    background-color: transparent;
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.login-b input:focus,
+.register-b input:focus {
+    outline: 0;
+}
+
+.login-b button,
+.register-b button {
+    width: 90%;
+    height: 50px;
+    border-radius: 5px;
+    font-size: medium;
+    border: 0;
+    background-color: var(--primary-color);
+    color: var(--color-white);
+    cursor: pointer;
+}
+
+.login-b button:active,
+.register-b button :active {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+.login-b-a {
+    width: 90%;
+    height: 50px;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    font-size: small;
+}
+
+.login-b-a a {
+    color: var(--color-black);
+}
+
+.login-b-b {
+    color: var(--color-black);
+    font-size: small;
+}
+
+@media(max-width:800px) {
+    .login {
+        display: flex;
+        flex-wrap: wrap;
+        overflow-y: scroll;
+        justify-content: center;
+    }
+
+    .login-a img {
+        height: 50vh;
+        border-radius: 20px;
+        margin-top: 30px;
+    }
+
+    .login-b {
+        width: 90%;
+        margin-left: 0px;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+}
+
+
+
+
+
+
+
+
+/* -------------- Register --------------- */
+
+
+
+.register {
+    height: 100vh;
+    width: 100%;
+    background-color: var(--primary-color);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.register-b {
+    width: 35%;
+    height: 60vh;
+    background-color: var(--secondary-color);
+    box-shadow: 0 0 8px 3px black;
+    border-radius: 30px;
+    margin-left: 120px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.register-a img {
+    width: 100%;
+    height: 100vh;
+    border-top-left-radius: 80px;
+    border-bottom-left-radius: 80px;
+}
+
+
+@media(max-width:800px) {
+    .register {
+        flex-wrap: wrap;
+        justify-content: center;
+        overflow-y: scroll;
+    }
+
+    .register-a img {
+        height: 50vh;
+        border-radius: 20px;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    .register-b {
+        width: 90%;
+        margin-left: 0px;
+        margin-top: 30px;
+    }
+}
+
+
+
+
+
+
+
+
+
+/* -------------- Header --------------- */
+
+
+
+.navbar {
+    height: 10vh;
+    width: 100%;
+    background-color: var(--primary-color);
+    box-shadow: 0 0 6px 2px var(--color-black);
+    display: flex;
+    align-items: center;
+    color: var(--color-white);
+    z-index: 1;
+}
+
+.navbar-a {
+    width: 70%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+}
+
+
+.navbar-b {
+    width: 30%;
+    height: 10vh;
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.navbar-a h1 {
+    font-size: 39px;
+    margin-left: 35px;
+    letter-spacing: 3px;
+}
+
+.navbar-b a {
+    text-decoration: none;
+    color: var(--color-white);
+}
+
+.navbar-b a:active {
+    color: var(--primary-color);
+}
+
+.navbar-b input {
+    height: 35px;
+    width: 200px;
+    border-radius: 30px;
+    border: 0;
+    padding-left: 8px;
+}
+
+.navbar-b input:focus {
+    outline: 0;
+}
+
+
+
+
+
+
+
+
+
+
+/* -------------- Home --------------- */
+
+
+.home {
+    height: 90vh;
+    width: 100%;
+    background-color: var(--secondary-color-2);
+    z-index: -1;
+}
+
+.home-a {
+    height: 90vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: last baseline;
+    flex-wrap: wrap;
+}
+
+.movie-list {
+    height: 79vh;
+    width: 95%;
+    overflow-y: scroll;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: left;
+    margin-left: 20px;
+}
+
+.all-movies {
+    width: 95%;
+    color: var(--primary-color);
+}
+
+.movie-list::-webkit-scrollbar {
+    width: 0;
+}
+
+.movie-card {
+    height: 380px;
+    width: 17%;
+    box-shadow: 0 0 6px 3px black;
+    border-radius: 5px;
+    background-color: var(--color-white);
+    margin: 20px 35px 20px 8px;
+    color: black;
+    text-decoration: none;
+    transition: transform .5s;
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+}
+
+.movie-card-a {
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.movie-card-a img {
+    width: 80%;
+    height: 260px;
+}
+
+.movie-card-b {
+    margin-top: -9px;
+}
+
+.movie-card-b-a {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-top: -20px;
+}
+
+.movie-card-b h2 {
+    margin-left: 25px;
+    margin-top: 3%;
+}
+
+.movie-card-b h3 {
+    margin-left: 25px;
+    font-size: medium;
+}
+
+.movie-card-b p {
+    margin-right: 25px;
+}
+
+.movie-card-b i {
+    color: gold;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* -------------- Dashboard --------------- */
+
+
+.dashboard {
+    height: 90vh;
+    width: 100%;
+    background-color: var(--secondary-color-2);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.dashboard-main{
+    height: 90vh;
+    width: 100%;
+}
+
+.dash-h {
+    margin-top: 20px;
+    margin-left: 37px;
+    position: absolute;
+    color: var(--primary-color);
+}
+
+.dash-a {
+    width: 100%;
+    height: 5vh;
+    margin-top: 60px;
+    position: absolute;
+    display: flex;
+    justify-content: right;
+}
+
+.dash-a a {
+    width: 120px;
+    height: 5vh;
+    background-color: rgb(2, 187, 2);
+    color: white;
+    border-radius: 3px;
+    margin-right: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.dash-b {
+    width: 100%;
+    height: 73vh;
+    margin-top: 123px;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+}
+
+.dash-b-a {
+    width: 95%;
+    height: 73vh;
+}
+
+.dash-table {
+    width: 99.8%;
+    height: 70px;
+    border: 2px solid black;
+    border-radius: 5px;
+    display: flex;
+    margin-bottom: 8px;
+}
+
+.movie-title {
+    width: 20%;
+    display: flex;
+    align-items: center;
+
+}
+
+.movie-description {
+    width: 25%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    overflow-x: scroll;
+    margin-top: 8px;
+}
+
+.movie-description::-webkit-scrollbar,
+.dash-b-b::-webkit-scrollbar {
+    width: 0;
+}
+
+.movie-genre {
+    width: 20%;
+    display: flex;
+    align-items: center;
+}
+
+.movie-rating {
+    width: 35%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.dash-table h3,
+.dash-table p {
+    margin-left: 30px;
+}
+
+.dash-b-b {
+    width: 100%;
+    height: 58vh;
+    margin-top: 36px;
+    overflow-y: scroll;
+}
+
+.movie-edit {
+    height: 35px;
+    width: 35px;
+    font-size: medium;
+    border: 0;
+    border-radius: 3px;
+    color: white;
+    background-color: blue;
+    margin-right: 8px;
+}
+
+.movie-delete {
+    height: 35px;
+    width: 35px;
+    font-size: medium;
+    border: 0;
+    border-radius: 3px;
+    color: white;
+    background-color: red;
+    margin-right: 8px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* -------------- Add Movie --------------- */
+
+.admovie {
+    height: 90vh;
+    width: 100%;
+    background-color: var(--secondary-color-2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.admovie_ {
+    width: 100%;
+    margin-left: 39px;
+}
+
+.admovie-a {
+    height: 70vh;
+    width: 95%;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    box-shadow: 0 0 6px 2px black;
+}
+.editmovie {
+    height: 50vh;
+    width: 95%;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    box-shadow: 0 0 6px 2px black;
+}
+
+.admovie-a-a {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: -10px;
+}
+
+.admovie-input-a {
+    width: 30%;
+    height: 20vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.admovie-input-a input {
+    width: 65%;
+    height: 35px;
+    border-radius: 3px;
+    border: 0;
+    transition: border .2s;
+}
+
+.admovie-input-a input:focus,
+.description-input:focus {
+    outline: 0;
+    border: 2px solid red;
+}
+
+.admovie-a-b {
+    width: 100%;
+}
+
+.admovie-input-b {
+    width: 100%;
+    height: 20vh;
+    margin-top: 10px;
+    display: block;
+}
+
+.description-input {
+    width: 97%;
+    height: 90px;
+    margin-top: 9px;
+    transition: border .2s;
+    border-radius: 3px;
+    border: 0;
+    margin-left: 20px;
+    background-color: white;
+}
+
+.admovie-input-b label {
+    margin-left: 20px;
+}
+
+.admovie-btn {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.admovie-btn button {
+    width: 120px;
+    height: 5vh;
+    background-color: rgb(2, 187, 2);
+    color: white;
+    border-radius: 3px;
+    border: 0;
+}
+
+.admovie-btn button:active {
+    background-color: rgb(2, 131, 2);
+}
+
+.image-input {
+    width: 97%;
+    height: 90px;
+    margin-top: 9px;
+    border: 2px dashed #ccc;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #f9f9f9;
+    transition: 0.3s;
+    margin-left: 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.image-input::file-selector-button {
+  display: block;
+  margin: auto;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.image-input:hover {
+    border-color: var(--primary-color);
+    background: #eef6ff;
+}
+
+.image-input::-webkit-file-upload-button {
+  visibility: hidden;
+}
+
+.image-input::before {
+  content: "Choose Image";
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  color: grey;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.image-input:hover {
+  border-color: var(--primary-color);
+}
+
+
+
+
+/* -------------- Moive Page --------------- */
+
+
+
+.singlemovie {
+    height: 90vh;
+    width: 100%;
+    background-color: var(--secondary-color-2);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.singlemovie img {
+    height: 550px;
+    width: 25%;
+}
+
+.movie-content {
+    height: 560px;
+    width: 50%;
+    color: var(--color-black);
+    overflow-y: scroll;
+}
+
+.movie-content::-webkit-scrollbar {
+    width: 0;
+}
+
+.single-title {
+    font-size: 50px;
+    margin-top: 0;
+}
+
+.single-year {
+    font-size: x-large;
+    margin-top: -30px;
+}
+
+.single-genre {
+    font-size: large;
+}
+
+.single-rating {
+    font-size: large;
+}
+
+.single-rating i {
+    color: gold;
+}
+
+.single-description {
+    font-size: medium;
+}
